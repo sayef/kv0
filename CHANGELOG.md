@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- kv0 now requires moraine 0.1.0-beta.3, which takes `parquet` 59.3.3 (encrypted Parquet files no
+  longer carry plaintext bloom filters) and `url` 2.5.9 (no stack overflow in `Url::origin()` on
+  nested `blob:` URLs).
+
 ## [0.1.0-beta.3](https://github.com/sayef/kv0/compare/v0.1.0-beta.2...v0.1.0-beta.3) - 2026-11-20
 
 ### Changed
