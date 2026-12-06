@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0-beta.4](https://github.com/sayef/kv0/compare/v0.1.0-beta.3...v0.1.0-beta.4) - 2026-12-06
+
 ### Security
 
 - kv0 now requires moraine 0.1.0-beta.3, which takes `parquet` 59.3.3 (encrypted Parquet files no
